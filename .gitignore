@@ -17,3 +17,4 @@ lrnenv/
 venv/
 .env/
 audiocnnenv/
+.venv/
